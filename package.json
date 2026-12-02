@@ -81,7 +81,7 @@
     "mocha-suppress-logs": "0.6.0",
     "nock": "15.0.6",
     "nodemon": "3.1.14",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.1",
     "sinon": "22.1.0"
   },
   "lint-staged": {
