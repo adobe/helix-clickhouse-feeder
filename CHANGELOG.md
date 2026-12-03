@@ -1,3 +1,9 @@
+## [1.7.1](https://github.com/adobe/helix-clickhouse-feeder/compare/v1.7.0...v1.7.1) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** update dependency semantic-release to v26 ([#80](https://github.com/adobe/helix-clickhouse-feeder/issues/80)) ([a9d8e8c](https://github.com/adobe/helix-clickhouse-feeder/commit/a9d8e8cb391b6dfdbfaeeba09ab69e824457d747))
+
 # [1.7.0](https://github.com/adobe/helix-clickhouse-feeder/compare/v1.6.0...v1.7.0) (2026-11-09)
 
 
