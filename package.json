@@ -25,7 +25,7 @@
     "testUrl": "/_status_check/healthcheck.json",
     "awsAttachAuthorizer": "helix-token-authorizer_v2",
     "fastlyServiceId!important": "",
-    "nodeVersion": 22
+    "nodeVersion": 24
   },
   "mocha": {
     "exclude": [
