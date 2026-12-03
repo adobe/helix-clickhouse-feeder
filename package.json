@@ -25,7 +25,7 @@
     "testUrl": "/_status_check/healthcheck.json",
     "awsAttachAuthorizer": "helix-token-authorizer_v2",
     "fastlyServiceId!important": "",
-    "nodeVersion": 22
+    "nodeVersion": 24
   },
   "mocha": {
     "exclude": [
@@ -81,7 +81,7 @@
     "mocha-suppress-logs": "0.6.0",
     "nock": "15.0.6",
     "nodemon": "3.1.14",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.1",
     "sinon": "22.1.0"
   },
   "lint-staged": {
